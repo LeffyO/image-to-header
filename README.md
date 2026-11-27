@@ -45,5 +45,3 @@ The generated header file contains the image data in a format suitable for rende
    }
    ```
 
-> [!IMPORTANT]
-> There is still a missing or mismatch between the app and description details
